@@ -11,7 +11,7 @@
  *   PR_NUMBER      - PR 编号
  *   PR_SHA         - PR HEAD 提交 SHA
  *   PR_HEAD_REPO   - PR 源仓库 (owner/repo)
- *   SOURCE_REPO    - 当前仓库 (默认 NapNeko/NapCatQQ)
+ *   SOURCE_REPO    - 当前仓库 (默认 shiraijikuu/NapCatQQ)
  *   RELEASE_REPO   - PR release 仓库 (默认 NapNeko/napcat-pr-release)
  *   TARGET_REPO    - Docker 仓库 (默认 NapNeko/NapCat-Docker)
  */
@@ -27,7 +27,7 @@ async function main (): Promise<void> {
   const prNumber = getEnv('PR_NUMBER', true);
   const prSha = getEnv('PR_SHA', true);
   const prHeadRepo = getEnv('PR_HEAD_REPO') || '';
-  const sourceRepo = getEnv('SOURCE_REPO') || 'NapNeko/NapCatQQ';
+  const sourceRepo = getEnv('SOURCE_REPO') || 'shiraijikuu/NapCatQQ';
   const releaseRepo = getEnv('RELEASE_REPO') || 'NapNeko/napcat-pr-release';
   const targetRepo = getEnv('TARGET_REPO') || 'NapNeko/NapCat-Docker';
 
